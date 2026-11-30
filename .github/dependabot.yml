@@ -1,6 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: bundler
+    open-pull-requests-limit: 20
     directory: /
     schedule:
       interval: weekly
